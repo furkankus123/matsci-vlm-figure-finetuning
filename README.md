@@ -1,4 +1,4 @@
-# matsci-vlm
+# matsci-vlm-figure-finetuning
 
 Code, configs and predictions for the paper on LoRA fine-tuning of Qwen2.5-VL-3B for materials
 characterization images, evaluated on the MatQnA multiple-choice questions (ICMLT 2027 submission).
