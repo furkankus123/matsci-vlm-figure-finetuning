@@ -1,0 +1,100 @@
+W1126 16:31:28.978000 2696 Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 2762.79it/s]
+W1126 16:31:39.251000 7320 Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+W1126 16:31:39.257000 34052 Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+W1126 16:31:39.258000 35492 Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+W1126 16:31:39.260000 25272 Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+W1126 16:31:39.273000 2072 Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+W1126 16:31:39.314000 6536 Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+[  307s] embedded 10/92 shards
+[  331s] embedded 20/92 shards
+[  346s] embedded 30/92 shards
+[  366s] embedded 40/92 shards
+[  382s] embedded 50/92 shards
+[  398s] embedded 60/92 shards
+[  414s] embedded 70/92 shards
+[  427s] embedded 80/92 shards
+[  441s] embedded 90/92 shards
+[  445s] embedded 88894 panels
+[  459s] 270 MatQnA figures + 20 synthetic
+[  579s] 14500 candidates
+W1126 16:41:21.934000 10772 Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+W1126 16:41:21.934000 26872 Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+W1126 16:41:21.934000 21032 Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+W1126 16:41:21.934000 25112 Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+W1126 16:41:21.935000 19804 Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+W1126 16:41:21.935000 1800 Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+[ 1545s] verification done
+{
+  "top_k": 50,
+  "panels": 88894,
+  "matqna_figures": 270,
+  "crops_per_figure": 256,
+  "synthetic": {
+    "planted": 130,
+    "retrieved_in_top_k": {
+      "2x2": 34,
+      "3x3": 52
+    },
+    "planted_per_grid": {
+      "3x3": 90,
+      "2x2": 40
+    },
+    "planted_inliers_quantiles": [
+      2.0,
+      21.5,
+      41.0,
+      109.5
+    ],
+    "nonplanted_inliers_max": 576,
+    "nonplanted_inliers_p999": 358.7059999999974,
+    "planted_ncc_quantiles": [
+      0.711,
+      0.801,
+      0.853,
+      0.939
+    ],
+    "planted_ncc_nan": 1,
+    "nonplanted_ncc_top5": [
+      0.98,
+      0.968,
+      0.965,
+      0.939,
+      0.831
+    ]
+  },
+  "real": {
+    "inliers_max": 111,
+    "inliers_quantiles_99_999": [
+      22.0,
+      49.5
+    ],
+    "pairs_inliers_ge": {
+      "8": 1097,
+      "10": 701,
+      "15": 334,
+      "20": 178,
+      "30": 67
+    },
+    "ncc_top10": [
+      0.513,
+      0.366,
+      0.356,
+      0.356,
+      0.327,
+      0.31,
+      0.308,
+      0.298,
+      0.284,
+      0.274
+    ],
+    "pairs_ncc_ge": {
+      "0.5": 1,
+      "0.6": 0,
+      "0.7": 0,
+      "0.8": 0,
+      "0.9": 0
+    }
+  },
+  "seconds": 1545
+}

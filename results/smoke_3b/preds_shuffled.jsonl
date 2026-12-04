@@ -1,0 +1,20 @@
+{"idx": 0, "mode": "shuffled", "category": "xps", "subtype": "Chemical state judgment and functional group recognition", "gold": "B", "pred": "B", "raw": "B", "correct": true}
+{"idx": 1, "mode": "shuffled", "category": "xps", "subtype": "Functional group identification and element identification", "gold": "C", "pred": "A", "raw": "A", "correct": false}
+{"idx": 2, "mode": "shuffled", "category": "tga", "subtype": "Thermal decomposition behavior and structural correlation", "gold": "C", "pred": "B", "raw": "B", "correct": false}
+{"idx": 3, "mode": "shuffled", "category": "xps", "subtype": "Element identification and peak position determination", "gold": "C", "pred": "C", "raw": "C", "correct": true}
+{"idx": 4, "mode": "shuffled", "category": "xrd", "subtype": "Phase qualitative analysis", "gold": "B", "pred": "B", "raw": "B", "correct": true}
+{"idx": 5, "mode": "shuffled", "category": "tem", "subtype": "Research on Interface and Interfacial Structure", "gold": "A", "pred": "A", "raw": "A", "correct": true}
+{"idx": 6, "mode": "shuffled", "category": "xrd", "subtype": "Phase identification and structural effect analysis", "gold": "A", "pred": "A", "raw": "A", "correct": true}
+{"idx": 7, "mode": "shuffled", "category": "afm", "subtype": "Quantitative analysis of surface roughness", "gold": "A", "pred": "A", "raw": "A", "correct": true}
+{"idx": 8, "mode": "shuffled", "category": "afm", "subtype": "Phase distribution and phase boundary identification", "gold": "A", "pred": "A", "raw": "A", "correct": true}
+{"idx": 9, "mode": "shuffled", "category": "dsc", "subtype": "Phase transition temperature analysis", "gold": "C", "pred": "D", "raw": "D", "correct": false}
+{"idx": 10, "mode": "shuffled", "category": "tem", "subtype": "Crystal structure and defect analysis (high-resolution imaging)", "gold": "A", "pred": "A", "raw": "A", "correct": true}
+{"idx": 11, "mode": "shuffled", "category": "tem", "subtype": "Research on Interface and Interfacial Structure", "gold": "C", "pred": "C", "raw": "C", "correct": true}
+{"idx": 12, "mode": "shuffled", "category": "sem", "subtype": "Surface structure and morphology recognition", "gold": "B", "pred": "B", "raw": "B", "correct": true}
+{"idx": 13, "mode": "shuffled", "category": "tga", "subtype": "Identification of weightlessness process and judgment of response stage", "gold": "B", "pred": "B", "raw": "B", "correct": true}
+{"idx": 14, "mode": "shuffled", "category": "xrd", "subtype": "Phase qualitative analysis", "gold": "A", "pred": "B", "raw": "B", "correct": false}
+{"idx": 15, "mode": "shuffled", "category": "xps", "subtype": "Chemical state judgment", "gold": "B", "pred": "B", "raw": "B", "correct": true}
+{"idx": 16, "mode": "shuffled", "category": "tem", "subtype": "Research on Interface and Interfacial Structure", "gold": "B", "pred": "B", "raw": "B", "correct": true}
+{"idx": 17, "mode": "shuffled", "category": "tem", "subtype": "Determination of Nanoparticle Morphology and Size / Crystal Structure and Defect Analysis", "gold": "D", "pred": "D", "raw": "D", "correct": true}
+{"idx": 18, "mode": "shuffled", "category": "tga", "subtype": "Residual mass and composition inference", "gold": "C", "pred": "C", "raw": "C", "correct": true}
+{"idx": 19, "mode": "shuffled", "category": "dsc", "subtype": "Analysis of the Impact of Thermal History and Material Processing", "gold": "A", "pred": "A", "raw": "A", "correct": true}

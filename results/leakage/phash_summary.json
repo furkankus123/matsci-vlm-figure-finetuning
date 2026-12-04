@@ -1,0 +1,13 @@
+{
+  "max_dist": 6,
+  "matqna_hashed": 4968,
+  "matqna_failed": 0,
+  "matscifig_hashed": 88894,
+  "matscifig_failed": 0,
+  "pairs": 0,
+  "matscifig_panels_matched": 0,
+  "matqna_images_matched": 0,
+  "pairs_by_dist": {},
+  "panels_by_technique": {},
+  "seconds": 68
+}

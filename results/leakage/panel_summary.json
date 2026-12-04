@@ -1,0 +1,73 @@
+{
+  "top_k": 50,
+  "panels": 88894,
+  "matqna_figures": 270,
+  "crops_per_figure": 256,
+  "synthetic": {
+    "planted": 130,
+    "retrieved_in_top_k": {
+      "2x2": 34,
+      "3x3": 52
+    },
+    "planted_per_grid": {
+      "3x3": 90,
+      "2x2": 40
+    },
+    "planted_inliers_quantiles": [
+      2.0,
+      21.5,
+      41.0,
+      109.5
+    ],
+    "nonplanted_inliers_max": 576,
+    "nonplanted_inliers_p999": 358.7059999999974,
+    "planted_ncc_quantiles": [
+      0.711,
+      0.801,
+      0.853,
+      0.939
+    ],
+    "planted_ncc_nan": 1,
+    "nonplanted_ncc_top5": [
+      0.98,
+      0.968,
+      0.965,
+      0.939,
+      0.831
+    ]
+  },
+  "real": {
+    "inliers_max": 111,
+    "inliers_quantiles_99_999": [
+      22.0,
+      49.5
+    ],
+    "pairs_inliers_ge": {
+      "8": 1097,
+      "10": 701,
+      "15": 334,
+      "20": 178,
+      "30": 67
+    },
+    "ncc_top10": [
+      0.513,
+      0.366,
+      0.356,
+      0.356,
+      0.327,
+      0.31,
+      0.308,
+      0.298,
+      0.284,
+      0.274
+    ],
+    "pairs_ncc_ge": {
+      "0.5": 1,
+      "0.6": 0,
+      "0.7": 0,
+      "0.8": 0,
+      "0.9": 0
+    }
+  },
+  "seconds": 1545
+}

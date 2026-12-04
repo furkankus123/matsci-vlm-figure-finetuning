@@ -1,0 +1,358 @@
+visualization_category,visualization_subtype,n,valid_share,n_images
+Microscopy,SEM,60851,1.0,20602
+Generic Plot,Line Graph,40624,1.0,23331
+Photograph,Sample Photo,23055,1.0,12073
+Simulation,FEA/FEM Result,21540,1.0,10052
+Schematic/Diagram,Mechanism Diagram,19494,1.0,12526
+Microscopy,Optical Micrograph,19345,1.0,7593
+Schematic/Diagram,Process Schematic,15061,1.0,10289
+Mechanical Test,Stress-Strain Curve,13077,1.0,7499
+Generic Plot,Bar Chart,13029,1.0,8365
+Diffraction,EBSD Map,11057,1.0,4179
+Schematic/Diagram,Experimental Setup,10317,1.0,8168
+Generic Plot,Scatter Plot,7713,1.0,5093
+Generic Plot,Histogram,7380,1.0,4186
+Microscopy,TEM,6299,1.0,2645
+Compositional Map,EDS Map,5989,1.0,2817
+Diffraction,XRD Pattern,5871,1.0,4038
+Mechanical Test,Load-Displacement Curve,4809,1.0,2731
+Diffraction,Inverse Pole Figure,4053,1.0,1845
+Photograph,Equipment Photo,3961,1.0,2998
+Tomography/3D,Micro-CT,3957,1.0,1845
+Microscopy,BF-TEM,3597,1.0,1798
+Mechanical Test,Generic Plot,3497,0.0,1964
+Tomography/3D,3D Reconstruction,3085,1.0,1527
+Generic Plot,Contour Plot,3083,1.0,1505
+Compositional Map,Elemental Distribution Map,3051,1.0,1361
+Spectroscopy,EDX Spectrum,2815,1.0,1782
+Mechanical Test,Hardness Map,2814,1.0,1951
+Diffraction,SAED,2669,1.0,1515
+Generic Plot,Heatmap,2552,1.0,1391
+Compositional Map,EBSD IPF Map,2472,1.0,1038
+Diffraction,Pole Figure,2390,1.0,1153
+Electrochemistry,Polarization Curve,2322,1.0,1442
+Spectroscopy,XPS Spectrum,2305,1.0,716
+Mechanical Test,Wear/Tribology Plot,2301,1.0,1199
+Mechanical Test,Fatigue/S-N Curve,2213,1.0,1325
+Photograph,In-situ Photo,2163,1.0,1023
+Thermal Analysis,DSC Curve,2077,1.0,1318
+Schematic/Diagram,Flowchart,2031,1.0,1922
+Simulation,MD Snapshot,1908,1.0,705
+Simulation,Phase-Field Simulation,1894,1.0,826
+Mechanical Test,DIC Strain Map,1814,1.0,826
+Machine Learning,Parity Plot,1733,1.0,849
+Microscopy,HAADF-STEM,1649,1.0,1006
+Mechanical Test,Fracture Toughness Plot,1476,1.0,959
+Phase/Equilibrium Diagram,CALPHAD Diagram,1449,1.0,861
+Microscopy,STEM,1399,1.0,714
+Microscopy,Confocal Microscopy,1283,1.0,581
+Thermal Analysis,TGA Curve,1237,1.0,825
+Simulation,DFT Result,1218,1.0,553
+Spectroscopy,FTIR Spectrum,1144,1.0,805
+Mechanical Test,Creep Curve,1075,1.0,568
+Generic Plot,Box Plot,1059,1.0,599
+Electrochemistry,Nyquist Plot,1018,1.0,645
+Crystal Structure,Unit Cell,969,1.0,541
+Microscopy,AFM,921,1.0,383
+Microscopy,DF-TEM,858,1.0,523
+Electrochemistry,Bode Plot,836,1.0,437
+Microscopy,Fluorescence Microscopy,784,1.0,482
+Mechanical Test,other,771,0.0,424
+Crystal Structure,Atomic Model,691,1.0,394
+Diffraction,Synchrotron Diffraction,627,1.0,332
+Tomography/3D,APT Reconstruction,627,1.0,342
+Mechanical Test,Nanoindentation Curve,626,1.0,360
+Machine Learning,Learning Curve,617,1.0,392
+Electrochemistry,Cyclic Voltammogram,545,1.0,305
+Spectroscopy,Raman Spectrum,541,1.0,367
+Simulation,MD Trajectory,515,1.0,228
+Thermal Analysis,DMA Curve,510,1.0,251
+Magnetic/Electronic,M-H Hysteresis Loop,503,1.0,305
+Mechanical Test,Bar Chart,456,0.0,290
+Generic Plot,Ashby Plot,442,1.0,340
+Machine Learning,Feature Importance Plot,439,1.0,269
+Spectroscopy,other,421,0.0,225
+Generic Plot,Arrhenius Plot,397,1.0,310
+Microscopy,Live/Dead Staining,383,1.0,271
+Phase/Equilibrium Diagram,Binary Phase Diagram,370,1.0,284
+Thermal Analysis,TMA Curve,370,1.0,255
+Table,Data Table,366,1.0,336
+Electrochemistry,Charge-Discharge Curve,337,1.0,216
+Spectroscopy,Mass Spectrum,335,1.0,190
+Machine Learning,t-SNE/UMAP/PCA Plot,317,1.0,196
+Simulation,CALPHAD Diagram,303,0.0,162
+Simulation,Monte Carlo Result,297,1.0,163
+Phase/Equilibrium Diagram,Ternary Phase Diagram,293,1.0,205
+Machine Learning,other,287,0.0,197
+Spectroscopy,UV-Vis Spectrum,269,1.0,190
+Thermal Analysis,other,245,0.0,155
+Magnetic/Electronic,I-V Curve,240,1.0,159
+Electrochemistry,Generic Plot,238,0.0,123
+Mechanical Test,Line Graph,232,0.0,119
+other,other,230,1.0,153
+Electrochemistry,Tafel Plot,223,1.0,178
+Magnetic/Electronic,Density of States,219,1.0,99
+Machine Learning,Bar Chart,216,0.0,127
+Magnetic/Electronic,M-T Curve,214,1.0,136
+Electrochemistry,Capacity Retention Plot,206,1.0,149
+Diffraction,Neutron Diffraction,202,1.0,106
+Optical/Photonic,Reflectance Spectrum,199,1.0,125
+Generic Plot,Radar Chart,199,1.0,133
+Spectroscopy,NMR Spectrum,192,1.0,124
+Machine Learning,Heatmap,184,0.0,98
+Electrochemistry,other,176,0.0,117
+Machine Learning,SHAP Plot,168,1.0,78
+Machine Learning,Scatter Plot,161,0.0,97
+Diffraction,EBSD IPF Map,161,0.0,68
+Spectroscopy,Photoluminescence Spectrum,156,1.0,93
+Machine Learning,Confusion Matrix,156,1.0,78
+Optical/Photonic,Absorbance Spectrum,151,1.0,114
+Optical/Photonic,Transmittance Spectrum,148,1.0,100
+Machine Learning,Line Graph,140,0.0,66
+Phase/Equilibrium Diagram,other,139,0.0,116
+Optical/Photonic,Refractive Index Plot,136,1.0,84
+Crystal Structure,Supercell,123,1.0,76
+Machine Learning,Generic Plot,113,0.0,57
+Mechanical Test,Scatter Plot,111,0.0,70
+Microscopy,other,105,0.0,51
+Spectroscopy,XANES Spectrum,93,1.0,50
+Electrochemistry,GITT/PITT Curve,93,1.0,42
+Compositional Map,WDS Map,90,1.0,40
+Magnetic/Electronic,Band Structure,88,1.0,54
+Phase/Equilibrium Diagram,TTT Diagram,85,1.0,67
+Phase/Equilibrium Diagram,CCT Diagram,84,1.0,65
+Optical/Photonic,other,82,0.0,51
+Machine Learning,Histogram,76,0.0,47
+Electrochemistry,Rate Capability Plot,73,1.0,56
+Machine Learning,Contour Plot,71,0.0,25
+Magnetic/Electronic,Generic Plot,65,0.0,40
+Electrochemistry,C-V Curve,64,0.0,41
+Spectroscopy,EELS Spectrum,59,1.0,42
+Phase/Equilibrium Diagram,Pourbaix Diagram,57,1.0,37
+Generic Plot,other,56,0.0,48
+Machine Learning,Flowchart,56,0.0,53
+Machine Learning,ROC Curve,55,1.0,34
+Simulation,other,54,0.0,40
+Spectroscopy,EXAFS Spectrum,54,1.0,26
+Machine Learning,Box Plot,53,0.0,25
+Magnetic/Electronic,other,52,0.0,34
+Diffraction,other,47,0.0,26
+Microscopy,In-situ Photo,40,0.0,14
+Tomography/3D,FIB-SEM Tomography,38,1.0,21
+Mechanical Test,DMA Curve,33,0.0,12
+Simulation,MD Result,31,0.0,17
+Simulation,Generic Plot,31,0.0,15
+Simulation,Mechanism Diagram,31,0.0,26
+Photograph,Experimental Setup,29,0.0,22
+Mechanical Test,Rheology Curve,26,0.0,10
+Optical/Photonic,J-V Curve,24,1.0,20
+Electrochemistry,Coulombic Efficiency Plot,23,1.0,19
+Generic Plot,Pie Chart,23,0.0,18
+Magnetic/Electronic,C-V Curve,21,1.0,11
+Magnetic/Electronic,Hall Effect Plot,21,1.0,12
+Microscopy,EBSD Map,20,0.0,8
+Electrochemistry,Bar Chart,19,0.0,8
+Magnetic/Electronic,ZFC/FC Curve,18,1.0,13
+Generic Plot,Table,18,0.0,17
+Electrochemistry,Line Graph,16,0.0,6
+Simulation,Line Graph,16,0.0,11
+Generic Plot,Generic Plot,16,0.0,11
+Generic Plot,Polar Plot,15,0.0,4
+other,Infrared Thermography,14,0.0,8
+Optical/Photonic,Ellipsometry Plot,13,1.0,8
+Simulation,Contour Plot,13,0.0,11
+Optical/Photonic,EQE/IQE Plot,12,1.0,10
+Mechanical Test,Ashby Plot,11,0.0,8
+Optical/Photonic,Infrared Thermography,11,0.0,5
+Magnetic/Electronic,Line Graph,11,0.0,7
+Diffraction,Generic Plot,10,0.0,10
+Spectroscopy,AES Spectrum,10,0.0,3
+Thermal Analysis,Generic Plot,10,0.0,10
+Electrochemistry,Mott-Schottky Plot,9,0.0,9
+Electrochemistry,I-V Curve,9,0.0,7
+Mechanical Test,Rheology Plot,9,0.0,4
+Compositional Map,other,9,0.0,5
+Simulation,3D Reconstruction,9,0.0,5
+other,Ultrasonic wave propagation image,8,0.0,1
+Simulation,Heatmap,7,0.0,5
+Mechanical Test,Rheology/Viscosity Plot,7,0.0,2
+Optical/Photonic,Fluorescence Microscopy,7,0.0,1
+Microscopy,Microscopy,7,0.0,1
+other,X-ray imaging,6,0.0,4
+Machine Learning,PCA Plot,6,0.0,4
+Optical/Photonic,In-situ Photo,6,0.0,2
+Thermal Analysis,Heatmap,6,0.0,4
+Schematic/Diagram,Schematic/Diagram,6,0.0,5
+Microscopy,DF-STEM,6,0.0,4
+Mechanical Test,Rheological Curve,6,0.0,3
+Simulation,Histogram,6,0.0,1
+Generic Plot,Probability Density Function,6,0.0,1
+Generic Plot,Data Table,6,0.0,5
+Generic Plot,Map,6,0.0,2
+Simulation,Simulation,6,0.0,5
+Spectroscopy,EPR Spectrum,6,0.0,3
+other,Geological Map,5,0.0,4
+Generic Plot,Contour plot,5,0.0,2
+Compositional Map,Heatmap,5,0.0,2
+Simulation,DEM Snapshot,5,0.0,2
+Microscopy,TEM Image,4,0.0,3
+other,X-ray,4,0.0,1
+Crystal Structure,other,4,0.0,4
+other,Western blot,4,0.0,4
+Machine Learning,Radar Chart,4,0.0,2
+Tomography/3D,3D reconstruction,4,0.0,1
+Phase/Equilibrium Diagram,Generic Plot,4,0.0,2
+Schematic/Diagram,Unit Cell,4,0.0,1
+Simulation,Atomic Model,4,0.0,3
+Mechanical Test,Flow Curve,4,0.0,3
+Machine Learning,Table,4,0.0,3
+Mechanical Test,Histogram,4,0.0,3
+Microscopy,SAED,4,0.0,1
+Microscopy,BF-STEM,4,0.0,3
+Schematic/Diagram,Surgical/Anatomical Schematic,4,0.0,1
+Schematic/Diagram,Sample Photo,4,0.0,3
+Compositional Map,EBSD Map,3,0.0,3
+Generic Plot,Photograph,3,0.0,3
+Spectroscopy,ESR Spectrum,3,0.0,2
+Generic Plot,Flowchart,3,0.0,3
+Generic Plot,Density Plot,3,0.0,1
+Generic Plot,Bubble Chart,3,0.0,2
+Generic Plot,Calibration Plot,3,0.0,1
+Generic Plot,Sensitivity Analysis Plot,3,0.0,1
+Mechanical Test,Dynamic Mechanical Analysis,3,0.0,3
+Generic Plot,Arrhenius plot,3,0.0,3
+Generic Plot,3D Surface Plot,3,0.0,1
+Simulation,DEM Result,3,0.0,2
+Schematic/Diagram,other,3,0.0,3
+Spectroscopy,Auger Spectrum,3,0.0,1
+Schematic/Diagram,Exploded View,3,0.0,1
+Schematic/Diagram,Equipment Photo,3,0.0,3
+Electrochemistry,Chronopotentiometric Curve,3,0.0,1
+Microscopy,Other,3,0.0,1
+Microscopy,HRADF-STEM,3,0.0,1
+Optical/Photonic,Optical Micrograph,3,0.0,3
+Tomography/3D,other,3,0.0,2
+Electrochemistry,Calibration Curve,3,0.0,2
+other,Thermographic Image,3,0.0,1
+other,Thermal Imaging,3,0.0,2
+other,Radiographic Film,3,0.0,1
+other,Immunoblot,2,0.0,1
+other,Infrared Imaging,2,0.0,1
+other,Infrared Thermal Image,2,0.0,1
+other,Infrared Thermal Imaging,2,0.0,2
+other,Thermal Camera Image,2,0.0,1
+other,Radiography,2,0.0,1
+Optical/Photonic,Photoluminescence Spectrum,2,0.0,2
+other,Angiography,2,0.0,1
+Microscopy,X-ray microscopy,2,0.0,1
+Electrochemistry,M-S Curve,2,0.0,1
+Photograph,Software Screenshot,2,0.0,1
+Electrochemistry,Potentiometric Titration Curve,2,0.0,1
+Electrochemistry,Other,2,0.0,2
+Microscopy,Atomic Force Microscopy,2,0.0,1
+Generic Plot,CIE Diagram,2,0.0,1
+Generic Plot,Bubble Plot,2,0.0,2
+Magnetic/Electronic,I-V curve,2,0.0,1
+Mechanical Test,Hardness Profile,2,0.0,2
+Simulation,TEM,2,0.0,1
+Simulation,MD Simulation,2,0.0,2
+Machine Learning,Mechanism Diagram,2,0.0,2
+Machine Learning,Process Schematic,2,0.0,1
+Simulation,DEM/MD Simulation,2,0.0,1
+Mechanical Test,Mechanism Diagram,2,0.0,1
+Spectroscopy,Emission Spectrum,2,0.0,1
+Spectroscopy,Optical Emission Spectrum,2,0.0,1
+Spectroscopy,Optical/Photonic,2,0.0,1
+Generic Plot,Probability Density Plot,2,0.0,1
+Generic Plot,Polar Diagram,2,0.0,1
+Generic Plot,Forest Plot,2,0.0,2
+Compositional Map,EELS Map,2,0.0,1
+Crystal Structure,Pole Figure,2,0.0,1
+Generic Plot,Legend,2,0.0,2
+Diffraction,Histogram,2,0.0,1
+Thermal Analysis,CALPHAD Diagram,2,0.0,1
+Photograph,Process Schematic,1,0.0,1
+Microscopy,HRTEM,1,0.0,1
+Microscopy,HAADF-TEM,1,0.0,1
+Microscopy,FIB-SEM Tomography,1,0.0,1
+Microscopy,BF-TEM image,1,0.0,1
+Optical/Photonic,Heatmap,1,0.0,1
+Optical/Photonic,Generic Plot,1,0.0,1
+Optical/Photonic,Contact Angle,1,0.0,1
+Optical/Photonic,CIE Diagram,1,0.0,1
+Microscopy,X-ray Imaging,1,0.0,1
+Microscopy,HAADF-STEM image,1,0.0,1
+other,Neutron dark-field imaging,1,0.0,1
+other,Neutron radiography,1,0.0,1
+other,Western Blot,1,0.0,1
+other,Geological Cross-section,1,0.0,1
+Microscopy,TEM image,1,0.0,1
+other,Thermal Image,1,0.0,1
+Thermal Analysis,DTA Curve,1,0.0,1
+other,Chemical Structure,1,0.0,1
+other,Topographic Map,1,0.0,1
+other,Thermography,1,0.0,1
+Mechanical Test,Hardness Test Profile,1,0.0,1
+Generic Plot,Arrhenius plots,1,0.0,1
+Generic Plot,3D Reconstruction,1,0.0,1
+Electrochemistry,Voltage-Time Curve,1,0.0,1
+Electrochemistry,Stability Plot,1,0.0,1
+Electrochemistry,Power Curve,1,0.0,1
+Electrochemistry,Potential Map,1,0.0,1
+Schematic/Diagram,Timeline,1,0.0,1
+Schematic/Diagram,Computer-Aided Design (CAD) Model,1,0.0,1
+Schematic/Diagram,Schematic Diagram,1,0.0,1
+Schematic/Diagram,Legend,1,0.0,1
+Schematic/Diagram,Design Schematic,1,0.0,1
+Schematic/Diagram,Chemical Structure,1,0.0,1
+Schematic/Diagram,Concept Design,1,0.0,1
+Electrochemistry,Open Circuit Potential Plot,1,0.0,1
+Photograph,Sample Photos,1,0.0,1
+Microscopy,Conf confocal microscopy,1,0.0,1
+Microscopy,Conf confocal Microscopy,1,0.0,1
+Electrochemistry,Differential Pulse Voltammogram,1,0.0,1
+Electrochemistry,I-t Curve,1,0.0,1
+Electrochemistry,Calibration Plot,1,0.0,1
+Mechanical Test,Damage Progression Plot,1,0.0,1
+Mechanical Test,Adhesion Curve,1,0.0,1
+Mechanical Test,Box Plot,1,0.0,1
+Simulation,CFD Analysis,1,0.0,1
+Simulation,CFD/Flow Simulation,1,0.0,1
+Mechanical Test,Other,1,0.0,1
+Mechanical Test,Hardness map,1,0.0,1
+Mechanical Test,Shear Stress Plot,1,0.0,1
+Mechanical Test,Strength vs. Parameter Plot,1,0.0,1
+Mechanical Test,Stress Relaxation Curve,1,0.0,1
+Mechanical Test,Pressure Test,1,0.0,1
+Machine Learning,Parallel Coordinate Plot,1,0.0,1
+Spectroscopy,Circular Dichroism,1,0.0,1
+Simulation,Pole Figure,1,0.0,1
+Simulation,SRIM/TRIM Simulation Result,1,0.0,1
+Mechanical Test,Forming Limit Diagram,1,0.0,1
+Mechanical Test,Forming Limit Curve,1,0.0,1
+Machine Learning,SHAP plot,1,0.0,1
+Magnetic/Electronic,Contour Plot,1,0.0,1
+Mechanical Test,Fatigue/S-Nercle,1,0.0,1
+Mechanical Test,Dynamic Mechanical Analysis (or Generic Plot),1,0.0,1
+Simulation,DEM Simulation,1,0.0,1
+Simulation,DEM/Discrete Element Method,1,0.0,1
+Simulation,DICTA Result,1,0.0,1
+Spectroscopy,GDOES Spectrum,1,0.0,1
+Spectroscopy,Generic Plot,1,0.0,1
+Spectroscopy,Fluorescence Spectrum,1,0.0,1
+Generic Plot,Violin Plot,1,0.0,1
+Generic Plot,Surface Plot,1,0.0,1
+Generic Plot,Other,1,0.0,1
+Generic Plot,Plot,1,0.0,1
+Generic Plot,Network Graph,1,0.0,1
+Spectroscopy,XANES Spectra,1,0.0,1
+Spectroscopy,Neutron Diffraction,1,0.0,1
+Spectroscopy,Reflectance Spectrum,1,0.0,1
+Generic Plot,Interaction Plot,1,0.0,1
+Generic Plot,Inset Plot,1,0.0,1
+Generic Plot,Image/Gel,1,0.0,1
+Generic Plot,Dendrogram,1,0.0,1
+Electrochemistry,Arrhenius Plot,1,0.0,1
+Electrochemistry,Amperometric response,1,0.0,1
+Electrochemistry,Bode plot,1,0.0,1
+Crystal Structure,Generic Plot,1,0.0,1

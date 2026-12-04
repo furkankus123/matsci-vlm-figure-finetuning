@@ -1,0 +1,22 @@
+
+full n=2219 images=264
+  base vision          +68.6 [+66.4, +70.9]
+  run vision           +71.7 [+69.4, +73.8]
+  base text            +62.9 [+60.3, +65.4]
+  run text             +66.1 [+63.6, +68.4]
+  base MG              +5.7 [+4.2, +7.3]
+  run MG               +5.6 [+4.2, +7.1]
+  d vision (run-base)  +3.0 [+1.7, +4.3]
+  d text (run-base)    +3.2 [+2.0, +4.4]
+  d MG (run-base)      -0.1 [-1.9, +1.4]
+
+subset n=309 images=164
+  base vision          +8.7 [+5.9, +11.7]
+  run vision           +17.2 [+13.6, +21.0]
+  base text            +0.0 [+0.0, +0.0]
+  run text             +3.9 [+2.0, +6.0]
+  base MG              +8.7 [+6.0, +11.8]
+  run MG               +13.3 [+9.7, +17.2]
+  d vision (run-base)  +8.4 [+5.0, +11.8]
+  d text (run-base)    +3.9 [+2.0, +5.9]
+  d MG (run-base)      +4.5 [+1.1, +7.9]

@@ -1,0 +1,11 @@
+
+full n=2219 images=264
+  base vision          +80.4 [+78.6, +82.2]
+  run vision           +81.4 [+79.6, +83.0]
+  base text            +77.3 [+75.4, +79.2]
+  run text             +78.7 [+76.8, +80.4]
+  base MG              +3.1 [+2.2, +4.1]
+  run MG               +2.7 [+1.9, +3.5]
+  d vision (run-base)  +0.9 [+0.4, +1.5]
+  d text (run-base)    +1.3 [+0.8, +1.9]
+  d MG (run-base)      -0.4 [-1.1, +0.3]

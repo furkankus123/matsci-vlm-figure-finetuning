@@ -1,0 +1,20 @@
+W1126 16:58:15.436000 10688 Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+W1126 16:58:26.146000 28288 Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+W1126 16:58:26.147000 23420 Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+W1126 16:58:26.148000 23912 Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+W1126 16:58:26.152000 5268 Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+W1126 16:58:26.167000 34516 Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+W1126 16:58:26.167000 14232 Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+W1126 16:58:26.175000 33848 Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+W1126 16:58:26.183000 22324 Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+88894 selected, 0 dropped by 0 excluded DOIs
+images: 10/92 shards
+images: 20/92 shards
+images: 30/92 shards
+images: 40/92 shards
+images: 50/92 shards
+images: 60/92 shards
+images: 70/92 shards
+images: 80/92 shards
+images: 90/92 shards
+wrote {'train': 84386, 'val': 4508} (undecodable skipped: 0)

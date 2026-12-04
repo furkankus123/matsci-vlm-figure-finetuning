@@ -1,0 +1,8 @@
+full n=2219 images=264
+  d vision (run-base)  +2.6 [+1.3, +3.8]
+  d text (run-base)    +0.3 [-0.9, +1.4]
+  d MG (run-base)      +2.3 [+0.9, +3.7]
+subset n=309 images=164
+  d vision (run-base)  +5.5 [+1.6, +9.2]
+  d text (run-base)    +2.6 [+0.7, +4.7]
+  d MG (run-base)      +2.9 [-1.0, +6.3]

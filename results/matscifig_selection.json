@@ -1,0 +1,53 @@
+{
+  "sem_cap": 1000000,
+  "val_frac": 0.05,
+  "seed": 0,
+  "n": 88894,
+  "n_dois": 9083,
+  "per_split": {
+    "train": 84386,
+    "val": 4508
+  },
+  "per_technique": {
+    "afm": {
+      "train": 881,
+      "val": 39
+    },
+    "dsc": {
+      "train": 1989,
+      "val": 88
+    },
+    "ftir": {
+      "train": 1070,
+      "val": 74
+    },
+    "raman": {
+      "train": 514,
+      "val": 27
+    },
+    "sem": {
+      "train": 57798,
+      "val": 3052
+    },
+    "tem": {
+      "train": 13094,
+      "val": 708
+    },
+    "tga": {
+      "train": 1151,
+      "val": 86
+    },
+    "xafs": {
+      "train": 144,
+      "val": 3
+    },
+    "xps": {
+      "train": 2156,
+      "val": 149
+    },
+    "xrd": {
+      "train": 5589,
+      "val": 282
+    }
+  }
+}
