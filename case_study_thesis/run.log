@@ -1,0 +1,83 @@
+W1204 17:30:02.789000 23620 Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+Loading weights:   0%|          | 0/824 [00:00<?, ?it/s]Loading weights:   3%|2         | 24/824 [00:00<00:03, 239.99it/s]Loading weights:   6%|5         | 48/824 [00:00<00:03, 232.45it/s]Loading weights:   9%|8         | 72/824 [00:00<00:03, 209.09it/s]Loading weights:  11%|#1        | 94/824 [00:00<00:03, 199.32it/s]Loading weights:  14%|#4        | 119/824 [00:00<00:03, 209.36it/s]Loading weights:  17%|#7        | 142/824 [00:00<00:03, 207.39it/s]Loading weights:  20%|##        | 168/824 [00:00<00:02, 222.90it/s]Loading weights:  23%|##3       | 191/824 [00:00<00:03, 207.62it/s]Loading weights:  26%|##6       | 216/824 [00:01<00:02, 204.57it/s]Loading weights:  29%|##9       | 240/824 [00:01<00:02, 202.35it/s]Loading weights:  32%|###2      | 264/824 [00:01<00:02, 198.50it/s]Loading weights:  35%|###4      | 287/824 [00:01<00:02, 193.76it/s]Loading weights:  38%|###7      | 310/824 [00:01<00:02, 198.56it/s]Loading weights:  41%|####      | 335/824 [00:01<00:02, 205.71it/s]Loading weights:  43%|####3     | 356/824 [00:01<00:02, 201.43it/s]Loading weights:  46%|####5     | 377/824 [00:01<00:02, 192.72it/s]Loading weights:  48%|####8     | 397/824 [00:01<00:02, 189.57it/s]Loading weights:  51%|#####     | 419/824 [00:02<00:02, 186.20it/s]Loading weights:  59%|#####8    | 486/824 [00:02<00:01, 313.95it/s]Loading weights:  68%|######8   | 563/824 [00:02<00:00, 439.71it/s]Loading weights:  78%|#######7  | 640/824 [00:02<00:00, 525.62it/s]Loading weights:  88%|########7 | 721/824 [00:02<00:00, 601.46it/s]Loading weights:  97%|#########6| 799/824 [00:02<00:00, 652.77it/s]Loading weights: 100%|##########| 824/824 [00:02<00:00, 311.53it/s]
+base fig4.1_img1.jpeg train_prompt 256
+base fig4.1_img1.jpeg neutral 50
+base fig4.1_img2.jpeg train_prompt 256
+base fig4.1_img2.jpeg neutral 79
+base fig4.2_img1.png train_prompt 256
+base fig4.2_img1.png neutral 51
+base fig4.2_img2.jpeg train_prompt 256
+base fig4.2_img2.jpeg neutral 91
+base fig4.2_img3.png train_prompt 256
+base fig4.2_img3.png neutral 73
+base fig4.3_img1.png train_prompt 228
+base fig4.3_img1.png neutral 59
+base fig4.3_img2.png train_prompt 256
+base fig4.3_img2.png neutral 47
+base fig4.3_img3.png train_prompt 256
+base fig4.3_img3.png neutral 61
+base fig4.3_img4.png train_prompt 256
+base fig4.3_img4.png neutral 82
+base fig4.4_img1.jpeg train_prompt 221
+base fig4.4_img1.jpeg neutral 62
+base fig4.4_img2.jpeg train_prompt 256
+base fig4.4_img2.jpeg neutral 57
+base fig4.4_img3.jpeg train_prompt 256
+base fig4.4_img3.jpeg neutral 78
+base fig4.4_img4.jpeg train_prompt 94
+base fig4.4_img4.jpeg neutral 55
+Loading weights:   0%|          | 0/824 [00:00<?, ?it/s]Loading weights:   3%|2         | 23/824 [00:00<00:04, 200.01it/s]Loading weights:   6%|5         | 48/824 [00:00<00:03, 208.09it/s]Loading weights:   8%|8         | 70/824 [00:00<00:03, 198.89it/s]Loading weights:  11%|#1        | 93/824 [00:00<00:03, 209.31it/s]Loading weights:  14%|#4        | 118/824 [00:00<00:03, 201.29it/s]Loading weights:  17%|#7        | 142/824 [00:00<00:03, 205.84it/s]Loading weights:  20%|##        | 168/824 [00:00<00:03, 216.71it/s]Loading weights:  23%|##3       | 191/824 [00:00<00:02, 214.33it/s]Loading weights:  26%|##5       | 214/824 [00:01<00:02, 213.32it/s]Loading weights:  29%|##8       | 236/824 [00:01<00:02, 212.19it/s]Loading weights:  31%|###1      | 258/824 [00:01<00:02, 200.06it/s]Loading weights:  34%|###3      | 279/824 [00:01<00:02, 195.88it/s]Loading weights:  36%|###6      | 299/824 [00:01<00:02, 192.76it/s]Loading weights:  39%|###9      | 322/824 [00:01<00:02, 198.16it/s]Loading weights:  42%|####1     | 342/824 [00:01<00:02, 194.86it/s]Loading weights:  44%|####3     | 362/824 [00:01<00:02, 183.88it/s]Loading weights:  46%|####6     | 382/824 [00:01<00:02, 182.79it/s]Loading weights:  49%|####9     | 406/824 [00:02<00:02, 186.23it/s]Loading weights:  53%|#####3    | 440/824 [00:02<00:01, 227.04it/s]Loading weights:  62%|######2   | 513/824 [00:02<00:00, 366.54it/s]Loading weights:  72%|#######1  | 591/824 [00:02<00:00, 482.50it/s]Loading weights:  81%|########  | 667/824 [00:02<00:00, 560.76it/s]Loading weights:  91%|######### | 747/824 [00:02<00:00, 624.89it/s]Loading weights:  99%|#########9| 816/824 [00:02<00:00, 633.21it/s]Loading weights: 100%|##########| 824/824 [00:02<00:00, 308.83it/s]
+R1 fig4.1_img1.jpeg train_prompt 73
+R1 fig4.1_img1.jpeg neutral 67
+R1 fig4.1_img2.jpeg train_prompt 61
+R1 fig4.1_img2.jpeg neutral 71
+R1 fig4.2_img1.png train_prompt 50
+R1 fig4.2_img1.png neutral 70
+R1 fig4.2_img2.jpeg train_prompt 105
+R1 fig4.2_img2.jpeg neutral 58
+R1 fig4.2_img3.png train_prompt 55
+R1 fig4.2_img3.png neutral 72
+R1 fig4.3_img1.png train_prompt 73
+R1 fig4.3_img1.png neutral 73
+R1 fig4.3_img2.png train_prompt 56
+R1 fig4.3_img2.png neutral 72
+R1 fig4.3_img3.png train_prompt 99
+R1 fig4.3_img3.png neutral 73
+R1 fig4.3_img4.png train_prompt 55
+R1 fig4.3_img4.png neutral 73
+R1 fig4.4_img1.jpeg train_prompt 69
+R1 fig4.4_img1.jpeg neutral 86
+R1 fig4.4_img2.jpeg train_prompt 81
+R1 fig4.4_img2.jpeg neutral 65
+R1 fig4.4_img3.jpeg train_prompt 66
+R1 fig4.4_img3.jpeg neutral 74
+R1 fig4.4_img4.jpeg train_prompt 93
+R1 fig4.4_img4.jpeg neutral 66
+Loading weights:   0%|          | 0/824 [00:00<?, ?it/s]Loading weights:   3%|2         | 23/824 [00:00<00:03, 203.54it/s]Loading weights:   6%|5         | 47/824 [00:00<00:03, 205.54it/s]Loading weights:   9%|8         | 72/824 [00:00<00:03, 213.50it/s]Loading weights:  12%|#1        | 96/824 [00:00<00:03, 206.93it/s]Loading weights:  15%|#4        | 120/824 [00:00<00:03, 208.86it/s]Loading weights:  17%|#7        | 143/824 [00:00<00:03, 214.72it/s]Loading weights:  20%|##        | 168/824 [00:00<00:03, 208.32it/s]Loading weights:  23%|##3       | 191/824 [00:00<00:03, 206.25it/s]Loading weights:  26%|##5       | 213/824 [00:01<00:02, 206.06it/s]Loading weights:  29%|##8       | 238/824 [00:01<00:02, 213.48it/s]Loading weights:  32%|###1      | 260/824 [00:01<00:02, 209.39it/s]Loading weights:  34%|###4      | 281/824 [00:01<00:02, 198.60it/s]Loading weights:  37%|###6      | 301/824 [00:01<00:02, 192.59it/s]Loading weights:  39%|###9      | 323/824 [00:01<00:02, 186.26it/s]Loading weights:  42%|####2     | 347/824 [00:01<00:02, 188.54it/s]Loading weights:  45%|####5     | 371/824 [00:01<00:02, 188.68it/s]Loading weights:  48%|####7     | 395/824 [00:01<00:02, 188.41it/s]Loading weights:  51%|#####     | 418/824 [00:02<00:02, 185.72it/s]Loading weights:  59%|#####9    | 487/824 [00:02<00:01, 311.57it/s]Loading weights:  69%|######8   | 567/824 [00:02<00:00, 437.86it/s]Loading weights:  78%|#######8  | 644/824 [00:02<00:00, 527.27it/s]Loading weights:  88%|########7 | 723/824 [00:02<00:00, 597.05it/s]Loading weights:  97%|#########7| 800/824 [00:02<00:00, 642.62it/s]Loading weights: 100%|##########| 824/824 [00:02<00:00, 309.25it/s]
+R2 fig4.1_img1.jpeg train_prompt 69
+R2 fig4.1_img1.jpeg neutral 49
+R2 fig4.1_img2.jpeg train_prompt 80
+R2 fig4.1_img2.jpeg neutral 58
+R2 fig4.2_img1.png train_prompt 81
+R2 fig4.2_img1.png neutral 59
+R2 fig4.2_img2.jpeg train_prompt 81
+R2 fig4.2_img2.jpeg neutral 64
+R2 fig4.2_img3.png train_prompt 69
+R2 fig4.2_img3.png neutral 42
+R2 fig4.3_img1.png train_prompt 114
+R2 fig4.3_img1.png neutral 61
+R2 fig4.3_img2.png train_prompt 103
+R2 fig4.3_img2.png neutral 65
+R2 fig4.3_img3.png train_prompt 99
+R2 fig4.3_img3.png neutral 61
+R2 fig4.3_img4.png train_prompt 101
+R2 fig4.3_img4.png neutral 61
+R2 fig4.4_img1.jpeg train_prompt 75
+R2 fig4.4_img1.jpeg neutral 44
+R2 fig4.4_img2.jpeg train_prompt 74
+R2 fig4.4_img2.jpeg neutral 63
+R2 fig4.4_img3.jpeg train_prompt 74
+R2 fig4.4_img3.jpeg neutral 46
+R2 fig4.4_img4.jpeg train_prompt 70
+R2 fig4.4_img4.jpeg neutral 60
+written 78 answers; case_study_thesis/grading.html, grading.csv, key.json

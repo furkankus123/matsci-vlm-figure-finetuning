@@ -1,0 +1,44 @@
+# Pipeline smoke test: 10 LoRA steps on 32 Cephalo samples (checks memory/speed on the RTX 4070).
+# Run from the project root:  .venv-lf/Scripts/llamafactory-cli train configs/smoke_lora_3b.yaml
+
+### model
+model_name_or_path: Qwen/Qwen2.5-VL-3B-Instruct
+image_max_pixels: 262144          # 512x512; MatQnA images are <= 500 px
+trust_remote_code: true
+
+### method
+stage: sft
+do_train: true
+finetuning_type: lora
+lora_rank: 8
+lora_target: all
+freeze_vision_tower: true
+freeze_multi_modal_projector: true
+
+### dataset
+dataset: cephalo
+dataset_dir: data/processed
+template: qwen2_vl
+cutoff_len: 2048
+max_samples: 32
+overwrite_cache: true
+preprocessing_num_workers: 1
+dataloader_num_workers: 0
+
+### output
+output_dir: checkpoints/smoke_lora_3b
+logging_steps: 1
+save_strategy: "no"
+plot_loss: false
+overwrite_output_dir: true
+report_to: none
+
+### train
+per_device_train_batch_size: 1
+gradient_accumulation_steps: 4
+learning_rate: 1.0e-4
+max_steps: 10
+lr_scheduler_type: cosine
+warmup_ratio: 0.1
+bf16: true
+seed: 42

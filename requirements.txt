@@ -1,0 +1,12 @@
+torch>=2.3
+transformers>=4.49
+accelerate>=0.33
+datasets>=2.20
+huggingface_hub>=0.24
+pillow>=10.0
+pandas>=2.0
+numpy>=1.26
+tqdm>=4.66
+imagehash>=4.3
+peft>=0.12
+tabulate>=0.9
