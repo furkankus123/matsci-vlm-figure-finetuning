@@ -1,0 +1,38 @@
+# large or third-party data, never commit
+data/
+checkpoints/
+.venv/
+.venv-lf/
+LLaMA-Factory/
+__pycache__/
+*.safetensors
+*.pt
+*.pth
+*.bin
+
+# secrets
+.env
+*.token
+
+# dataset images (MatQnA / MatSciFig / Cephalo are not ours to redistribute)
+results/subset_review/
+results/leakage/*.png
+
+# unpublished thesis micrographs and the pages that embed them
+case_study_thesis/images/
+case_study_thesis/*.html
+
+# machine-specific helpers and local notes
+scripts/autoresume.sh
+results/autoresume.log
+results/*_crashed*.log
+CLAUDE.md
+KICKOFF.md
+docs/matscifig_access_email.md
+
+# LaTeX build files and backups
+paper/_backup_before_controls/
+paper/*.log
+paper/*.blg
+paper/*.aux
+paper/*.out
