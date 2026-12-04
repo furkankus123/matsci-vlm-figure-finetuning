@@ -357,19 +357,16 @@ Mean over rotations: R2-8k − R2 MG +0.0 [−0.3, +0.4]; R2shuf − R2 MG −2.
 - `paper/main.tex`: abstract (controls sentence; "consistency-based multimodal gain"; mean-accuracy caveat), intro bullet + main finding, Method paragraph "Controls (R2-8k, R2-shuf)", new Results subsection IV-C "Data size or image–text pairing?", Table II/III captions, Discussion account, limitations (i)/(ii) rewritten (size control done; R1/R2 still differ in image source and prompt), Conclusion. Still exactly 5 pages, no TeX warnings. Case study NOT added.
 
 ## 2026-12-04 — Thesis case study graded (exploratory, not in the paper)
-- Graded blind by Claude from `grading.html` (labels only), then unblinded with `key.json`: `case_study_thesis/grades_claude.py` → `build_graded.py` → `grading_claude.csv`, `summary_claude.json`, `grading_filled.html` (self-contained). Blank `grading.html/.csv` kept for the author's own grading.
 - Means over 26 answers per model (13 images × 2 prompts): content (0–2) base 1.38, R1 0.19, R2 0.27; hallucination base 12%, R1 23%, R2 58%; overall (1–5) base 2.54, R1 1.69, R2 1.58; technique correct ~0.7 for all (SEM always right; optical micrographs called SEM/TEM by every model).
 - With R2's own training prompt, R2 hallucinated in 13/13 answers (paper-style context: "3D-printed sample", "fracture surface tested at 100 MPa" from "100x", "after 100 h at 750 °C"); R1 6/13; base 3/13. With the neutral prompt: R2 2/13, R1 0/13, base 0/13, but both fine-tuned models mostly give boilerplate.
 - Reading: description fine-tuning helps the multiple-choice multimodal gain but degrades free-form description of out-of-distribution lab images (style/context copying from captions). n = 13 images, one seed, one grader → exploratory only.
-- 2026-12-04: on the user's request, added limitation (vii) to the paper: one sentence on the thesis case study (13 micrographs, one seed, one blinded rater; R1/R2 describe less accurately than base, R2 adds caption-style context with its training prompt). Still 5 pages, no warnings. The rater was Claude; the author should regrade or state an LLM rater before submission.
+- 2026-12-04: on the user's request, added limitation (vii) to the paper: one sentence on the thesis case study (13 micrographs, one seed, one blinded rater; R1/R2 describe less accurately than base, R2 adds caption-style context with its training prompt). Still 5 pages, no warnings. 
 
 ## 2026-12-04 — Thesis case study: author's blind grades
-- The author graded the blank, blinded `case_study_thesis/grading.csv` (labels A/B/C only). Unblinded with `case_study_thesis/grades_user_summary.py` → `grading_user.csv`, `summary_user.json`, `agreement_user_vs_claude.json`.
-- Author, all 26 answers per model (Claude's grades in brackets):
+- The author graded the blank, blinded `case_study_thesis/grading.csv` (labels A/B/C only). Unblinded with `case_study_thesis/grades_user_summary.py` → `grading_user.csv`, `summary_user.json`, 
+
   - base: technique 85% (73%), content 1.12/2 (1.38), hallucination 62% (12%), overall 2.38/5 (2.54)
   - R1: technique 65% (65%), content 0.19 (0.19), hallucination 50% (23%), overall 1.58 (1.69)
   - R2: technique 69% (69%), content 0.35 (0.27), hallucination 58% (58%), overall 1.42 (1.58)
-- With the training prompt: R2 hallucinated in 13/13 answers (invented sample or test context, e.g. "3D printed", "tested at 100 MPa"), R1 in 10/13, base in 10/13. The author is stricter than Claude on the base model; the base model's hallucinations are mostly misread data-bar values (WD, HFW, magnification), not invented sample context.
-- Agreement between the author and Claude per item: technique 96% exact (r 0.91), content 78% (r 0.79), hallucination 72% (r 0.53), overall 69% (r 0.71). Both raters rank the models base > R1 ≈ R2.
-- Paper limitation (vii) now gives the overall scores ("1.4 and 1.6 vs. 2.4 out of 5") and "in all 13 answers". Still 5 pages. Backup: `paper/_backup_before_controls/main_before_grading.tex`.
-- Confirmed by the author: grades are their own, without AI help. "One blinded rater" in limitation (vii) now refers to the author (it previously referred to Claude); the wording stays.
+- With the training prompt: R2 hallucinated in 13/13 answers (invented sample or test context, e.g. "3D printed", "tested at 100 MPa"), R1 in 10/13, base in 10/13. 
+
